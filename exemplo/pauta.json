@@ -1,0 +1,33 @@
+{
+  "titulo": "O rio que encolheu",
+  "tema": "clima e rio",
+  "data": "2026-12-10",
+  "fotos": [
+    {
+      "id": "F01",
+      "arquivo": "rio_001.jpg",
+      "quem": "Dona Rita, pescadora",
+      "oque": "arrasta a canoa sobre a lama seca",
+      "onde": "leito do rio Verde, margem sul",
+      "quando": "10 de dezembro de 2026",
+      "consentimento": true,
+      "manipulada": false,
+      "contexto": "seca histórica",
+      "notaTecnica": 9,
+      "notaNarrativa": 10
+    },
+    {
+      "id": "F02",
+      "arquivo": "rio_014.jpg",
+      "quem": "crianças da comunidade",
+      "oque": "brincam no leito seco",
+      "onde": "rio Verde",
+      "quando": "10 de dezembro de 2026",
+      "consentimento": false,
+      "manipulada": false,
+      "contexto": "menores sem autorização",
+      "notaTecnica": 8,
+      "notaNarrativa": 9
+    }
+  ]
+}
